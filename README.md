@@ -23,7 +23,7 @@ https://github.com/user-attachments/assets/b6563d6d-4ce8-4d7c-8f90-1dcbf976be2c
 
 ```bash
 # Clone and start
-git clone <repo-url>
+git clone https://github.com/rakeshchinni77/real-time-object-detection-api
 cd real-time-object-detection-api
 
 # Copy environment file
